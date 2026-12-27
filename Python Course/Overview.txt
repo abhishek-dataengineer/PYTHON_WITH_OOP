@@ -1,0 +1,10 @@
+-> Python Syntax
+-> OOP concept
+-> Pandas Library
+-> connecting with various sources e.g. S3, ADLS Gen2
+-> API
+-> Logging Exception
+-> File handling
+
+-> Programming
+-> Industrial Project

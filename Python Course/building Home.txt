@@ -1,0 +1,19 @@
+1.) Land Dim => 100ft * 100 ft
+
+2.) Garden Dim => 100 ft * 20 ft
+
+3.) Home area => 80 ft * 60 ft
+
+4.) Total no. Bedroom => 4
+           Kitchen => 1
+           Master Bedroom => 2
+           Bedroom => 2
+           Hall => 1
+
+5.) Labour  ---> i) Mistri -> 2 -> Jagmohan(1000rs per day wages) and Rampyare(800 rs per day wages)
+             ii.) Labour -> 4 -> Mahesh (500rs), Mithilesh(400rs), Ramesh(400rs), and Sumesh(300rs)
+
+6.) Materials ----> Bricks => 10.5rs/piece
+                Bars => 5000rs/Ton
+                concrete => 3200rs/Ton
+                cement => 6.2rs/kg
